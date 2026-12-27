@@ -1,0 +1,109 @@
+#----------------------------------Creation & Dimensions----------------------------------
+print("\n----------------------------------Question Number 1----------------------------------\n")
+#Create a 1-D NumPy array containing the values 10, 20, 30, 40, and 50. Display the array.
+import numpy as np
+arr1 = np.array([10, 20, 30, 40, 50])
+print("The 1-D array is =\n", arr1)
+
+print("\n----------------------------------Question Number 2----------------------------------\n")
+#Create a 2-D NumPy array with 2 rows and 4 columns using the values 1 to 8. Display the array.
+import numpy as np
+arr2 = np.array([[1, 2, 3, 4], [5, 6, 7, 8]])
+print("The 2-D array is =\n", arr2)
+
+print("\n----------------------------------Question Number 3----------------------------------\n")
+#Create a 3-D NumPy array with two layers. Each layer must contain 2 rows and 2 columns. Use different values in the two layers and display the result.
+import numpy as np
+arr3 = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+print("The 3-D array is =\n", arr3)
+
+print("\n----------------------------------Question Number 4----------------------------------\n")
+#Create a 2-D NumPy array representing these student marks and display it: Student 1: 72, 81, 90; Student 2: 65, 78, 84; Student 3: 88, 91, 79
+import numpy as np
+arr4 = np.array([[72, 81, 90], [65, 78, 84], [88, 91, 79]])
+print("Student marks array is =\n", arr4)
+
+print("\n----------------------------------Question Number 5----------------------------------\n")
+#Create a 1-D NumPy array containing five values. Display the array and its number of dimensions using the appropriate NumPy array property.
+import numpy as np
+arr5 = np.array([5, 15, 25, 35, 45])
+print("The array is =", arr5)
+print("Its number of dimensions is =", arr5.ndim)
+
+print("\n----------------------------------Question Number 6----------------------------------\n")
+#Create a 2-D NumPy array containing 3 rows and 4 columns. Display the array and its number of dimensions.
+import numpy as np
+arr6 = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]])
+print("The 2-D array is =\n", arr6)
+print("Its number of dimensions is =", arr6.ndim)
+
+print("\n----------------------------------Question Number 7----------------------------------\n")
+#Create a 3-D NumPy array containing 2 layers, with each layer having 3 rows and 2 columns. Display the array and its number of dimensions.
+import numpy as np
+arr7 = np.array([[[1, 2], [3, 4], [5, 6]], [[7, 8], [9, 10], [11, 12]]])
+print("The 3-D array is =\n", arr7)
+print("Its number of dimensions is =", arr7.ndim)
+
+print("\n----------------------------------Question Number 8----------------------------------\n")
+#Create a 2-D NumPy array for classroom attendance where each row represents a student and each column represents a day. Use 3 students and 4 days. Display the array.
+import numpy as np
+arr8 = np.array([
+    [1, 1, 0, 1],  # Student 1 (4 days)
+    [1, 0, 1, 1],  # Student 2 (4 days)
+    [1, 1, 1, 1]   # Student 3 (4 days)
+    ])
+print("Classroom attendance array (1=Present, 0=Absent) is =\n", arr8)
+
+print("\n----------------------------------Question Number 9----------------------------------\n")
+#Create a 3-D NumPy array to represent data for 2 classes, where each class has 2 students and 3 subject values. Display the array.
+import numpy as np
+arr9 = np.array([[[85, 90, 88], [76, 82, 79]],
+                [[91, 87, 94], [68, 74, 71]]])
+print("3-D array for 2 classes is =\n", arr9)
+
+print("\n----------------------------------Question Number 10----------------------------------\n")
+#Create one 1-D array, one 2-D array, and one 3-D array. Display all three arrays and display the number of dimensions of each.
+import numpy as np
+arr10_1d = np.array([10, 20, 30])
+arr10_2d = np.array([[1, 2], [3, 4]])
+arr10_3d = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+
+print("1-D array is =\n", arr10_1d)
+print("1-D array dimensions =", arr10_1d.ndim)
+print("\n2-D array is =\n", arr10_2d)
+print("2-D array dimensions =", arr10_2d.ndim)
+print("\n3-D array is =\n", arr10_3d)
+print("3-D array dimensions =", arr10_3d.ndim)
+
+print("\n----------------------------------Question Number 11----------------------------------\n")
+#Create a 2-D NumPy array with 3 rows and 3 columns. Add comments in your code identifying the rows and columns.
+import numpy as np
+arr11 = np.array([[10,20,30],[40,50,60],[70,80,90]])
+print("2-D array (3x3) is =\n", arr11)
+
+print("\n----------------------------------Question Number 12----------------------------------\n")
+#Create a 3-D NumPy array with 2 layers. Add comments in your code identifying the layers, rows, and columns represented by the array. Display the complete array.
+import numpy as np
+arr12 = np.array([[[1,2],[3,4]],[[5,6],[7,8]]])
+print("Complete 3-D array is =\n", arr12)
+
+print("\n----------------------------------Question Number 13----------------------------------\n")
+#Create a 1-D NumPy array representing the temperatures recorded on five days. Display the array and its number of dimensions.
+import numpy as np
+arr13 = np.array([28.5, 30.0, 29.2, 31.5, 27.8])
+print("Temperatures array is =", arr13)
+print("Its number of dimensions is =", arr13.ndim)
+
+print("\n----------------------------------Question Number 14----------------------------------\n")
+#Create a 2-D NumPy array representing the marks of 4 students in 3 subjects. Display the array and identify the rows and columns through comments.
+import numpy as np
+arr14 = np.array([[78,     85,    92],[65,     70,    74],[88,     91,    84],[72,     68,    79]])
+print("Marks of 4 students in 3 subjects =\n", arr14)
+
+
+print("\n----------------------------------Question Number 15----------------------------------\n")
+#Create a 3-D NumPy array representing 2 classes, with 3 students in each class and 2 subject values for each student. Display the complete array and its number of dimensions.
+import numpy as np
+arr15 = np.array([[[80, 85],[75, 90],[88, 92]],[[70, 78],[82, 86],[91, 95]]])
+print("Complete 3-D array is =\n", arr15)
+print("Its number of dimensions is =", arr15.ndim)
